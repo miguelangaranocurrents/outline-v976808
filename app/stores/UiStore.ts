@@ -410,6 +410,8 @@ class UiStore {
       this.secondaryRightSidebar = panel;
     } else {
       this.rightSidebar = panel;
+      // Persist immediately so later unrelated saves don't write a stale panel
+      this.persist();
     }
   };
 
